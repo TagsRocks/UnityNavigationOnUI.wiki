@@ -13,5 +13,6 @@ If a character does not have an Override Unity UI Dialogue UI Controls component
 http://www.pixelcrushers.com/dialogue_system/manual/html/unity_dialogue_u_i.html#unityDialogueUIKeyboardNav
 Keyboard/Gamepad Navigation
 
-TransferItem
-https://youtu.be/wt44zNXeUvI?t=4m15s
+DevDog
+http://devdog.io/unity-assets/inventory-pro/documentation/2.5p/ui-components/action-helper
+http://devdog.io/unity-assets/inventory-pro/documentation/2.5p/components/controller-support
