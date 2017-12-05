@@ -12,6 +12,13 @@ NGUI/InControl GitHubs that have permission notices and links.
 NGUI - https://github.com/thomaschampagne/NGUI270Revive
 InControl - https://github.com/pbhogan/InControl
 
+TransferItem
+https://youtu.be/wt44zNXeUvI?t=4m15s
+
+Modal Explicit
+https://youtu.be/07-p-UiaoP0?t=1h4m46s
+https://docs.unity3d.com/Manual/script-SelectableNavigation.html
+
 Also in wiki:
 Look at AC xbox controller UI
 DevDog Inventory Pro Actions
